@@ -1,0 +1,3 @@
+This application is a clock made using date-fns that displays the current date and time using installed dependencies.
+In order to recreate a project like this, you need to install the dependencies using (npm install date-fns @2.30.0) then import it to your App.jsx file using (import{format, compareAsc} from "date-fns").
+In the App function create a paragraph and write JavaScript in the paragraph {format (new Date(), "MM/dd/yyyy h:mm a")}

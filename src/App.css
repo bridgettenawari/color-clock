@@ -1,0 +1,21 @@
+.clock {
+	background-color: hsl(300, 100%, 10%);
+	margin: 50px;
+	padding: 50px;
+	width: 350px;
+	display: block;
+  align-content: center;
+	text-align: center;
+	box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.5);
+	color: rgb(0, 0, 0);
+	border: 1px solid rgb(0, 0, 0);
+}
+.text {
+	border: 1px solid rgb(0, 0, 0);
+	padding: 5px;
+	margin: 0.5px;
+}
+.time {
+	border: 1px solid rgb(0, 0, 0);
+	padding: 5px;
+}
